@@ -1,5 +1,7 @@
 # mcp-smith
 
+[![npm version](https://img.shields.io/npm/v/mcp-smith.svg)](https://www.npmjs.com/package/mcp-smith)
+
 Auto-generate MCP (Model Context Protocol) servers from any OpenAPI/Swagger specification. One command turns your REST API into Claude-compatible tools.
 
 ```bash
@@ -28,6 +30,8 @@ npm install -g mcp-smith
 ```
 
 Requires Node.js >= 18.
+
+Package page: [npmjs.com/package/mcp-smith](https://www.npmjs.com/package/mcp-smith)
 
 ## Commands
 
