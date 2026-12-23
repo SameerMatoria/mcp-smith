@@ -1,0 +1,51 @@
+{
+  "name": "mcp-smith",
+  "version": "1.0.0",
+  "description": "Auto-generate MCP servers from OpenAPI/Swagger specifications",
+  "main": "src/index.js",
+  "bin": {
+    "mcp-smith": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "templates/",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": ["mcp", "openapi", "swagger", "code-generation", "model-context-protocol", "claude", "ai", "typescript"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SameerMatoria/mcp-smith.git"
+  },
+  "homepage": "https://github.com/SameerMatoria/mcp-smith#readme",
+  "bugs": {
+    "url": "https://github.com/SameerMatoria/mcp-smith/issues"
+  },
+  "author": "Sameer Matoria",
+  "dependencies": {
+    "@apidevtools/swagger-parser": "^10.1.0",
+    "axios": "^1.7.0",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.0.0",
+    "fs-extra": "^11.2.0",
+    "handlebars": "^4.7.8",
+    "inquirer": "^8.2.6",
+    "prettier": "^3.3.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/tests/**/*.test.js"]
+  }
+}

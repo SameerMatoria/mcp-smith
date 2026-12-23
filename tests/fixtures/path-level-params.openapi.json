@@ -1,0 +1,37 @@
+{
+  "openapi": "3.0.3",
+  "info": { "title": "Path Params Test API", "version": "1.0.0" },
+  "paths": {
+    "/orgs/{orgId}/repos/{repoId}": {
+      "parameters": [
+        {
+          "name": "orgId",
+          "in": "path",
+          "required": true,
+          "schema": { "type": "string" }
+        },
+        {
+          "name": "repoId",
+          "in": "path",
+          "required": true,
+          "schema": { "type": "string" },
+          "description": "path-level repoId"
+        }
+      ],
+      "get": {
+        "operationId": "getOrgRepo",
+        "summary": "Get a repo in an org",
+        "parameters": [
+          {
+            "name": "repoId",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "integer" },
+            "description": "operation-level repoId (overrides path-level)"
+          }
+        ],
+        "responses": { "200": { "description": "OK" } }
+      }
+    }
+  }
+}
